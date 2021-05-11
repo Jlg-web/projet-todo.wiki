@@ -1,3 +1,4 @@
+## Méthode addItem
 
 ```javascript	
 Controller.prototype.addItem = function (title) {
