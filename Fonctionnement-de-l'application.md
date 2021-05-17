@@ -6,4 +6,7 @@ Nous allons détailler plus bas les différentes actions possible avec l'applica
 
 ## 1 - Créer un todo
 
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/img-1.jpg)
+
+
 
