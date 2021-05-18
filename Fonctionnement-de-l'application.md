@@ -35,7 +35,7 @@ Pour **valider cette modification**, appuyer simplement sur **entrer**
 
 ![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/img-3.jpg)
 
-## 3 - Modifier l'état d'une tâche
+## 3 - Modifier le statut d'une tâche
 
 Pour passer une tâche en **"terminé"**, Cliquez sur le cercle à gauche du texte.
 
@@ -46,6 +46,32 @@ Un bouton **"clear completed"** apparait en bas à droite et permet **d'effacer*
 ![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/todos-termine%CC%81.jpg)
 
 Nous pouvons voir sur l'exemple que **2 tâches sont complétées** et **une tâche reste en cours**.
+
+## 4 - Voir le statut de nos tâches
+
+Le bouton **All** permet de voir l'ensemble de nos tâches quel que soit le statut
+
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/statut-all.jpg)
+
+Le bouton **Active** permet de filtrer et d'afficher les tâches en cours
+
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/statut-en-cours.jpg)
+
+Le bouton **completed** permet de filtrer et d'afficher les tâches terminées
+
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/statut-termine%CC%81.jpg)
+
+## 5 - Supprimer une ou plusieurs tâches
+
+Pour **supprimer une tâche**, survolez simplement l'élément souhaité et cliquez sur la croix à droite
+
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/statut-termine%CC%81.jpg)
+
+
+
+
+
+
 
 
 
