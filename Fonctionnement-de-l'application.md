@@ -65,7 +65,12 @@ Le bouton **completed** permet de filtrer et d'afficher les tâches terminées
 
 Pour **supprimer une tâche**, survolez simplement l'élément souhaité et cliquez sur la croix à droite
 
-![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/statut-termine%CC%81.jpg)
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/supp-ta%CC%82che.jpg)
+
+Pour **Supprimer plusieurs tâches complétées** en même temps, cliquez sur clear completed en bas à droite
+
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/clear-completed.jpg)
+
 
 
 
