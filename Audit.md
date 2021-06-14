@@ -1,1 +1,20 @@
-# Audit
+## 1- Fonctionnement
+
+## Analyse du site concurrent TodoListMe
+
+### Fonctionnement du site : 
+Une application de todo-liste permettant de réaliser plusieurs actions :
+- Créer des listes de tâches à effectuer et de les classer par catégories
+- Ajouter, supprimer ou éditer des tâches
+- Filtrer les tâches de la liste par ordre alphabétique, aléatoirement ou par top
+- Un système de drag and drop permettant de glisser les todos dans 2 catégories « tomorrow » et « later »
+
+### Frameworks utilisés :
+Ce site utilise les frameworks javascript suivants :
+- jQuery
+- jQuey UI
+- List.js
+
+## 2- Outils chrome - analyse de la performance
+
+### Onglet Network
