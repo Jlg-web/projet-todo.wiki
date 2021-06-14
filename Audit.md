@@ -18,3 +18,5 @@ Ce site utilise les frameworks javascript suivants :
 ## 2- Outils chrome - analyse de la performance
 
 ### Onglet Network
+
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-1.jpg)
