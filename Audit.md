@@ -20,3 +20,7 @@ Ce site utilise les frameworks javascript suivants :
 ### Onglet Network
 
 ![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-1.jpg)
+Affichage complet du site : **8.05 secondes**
+
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-2.jpg)
+Affichage complet du site (version slow 3G) : **32.77 secondes**
