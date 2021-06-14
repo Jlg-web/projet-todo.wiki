@@ -24,3 +24,18 @@ Affichage complet du site : **8.05 secondes**
 
 ![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-2.jpg)
 Affichage complet du site (version slow 3G) : **32.77 secondes**
+
+
+Le fichier le plus long à charger est le fichier « texture.png » qui correpsond à la texture
+en background du site. Le fichier se charge en 0,45 secondes .
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-3.jpg)
+
+### Onglet Performance
+
+**Ajout d'un item**
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-4.jpg)
+
+**Filtrer**
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-5.jpg)
+
+
