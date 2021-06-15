@@ -56,20 +56,20 @@ l’ensemble des tâches
 
 ### Onglet Network
 
-**IMG 1**
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/todos-img-1.jpg)
 Affichage complet du site : **6.38 secondes**
 
-**IMG 2**
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/todos-img-2.jpg)
 Affichage complet du site (version slow 3G) : **12.92 secondes**
 
 Le fichier le plus long à charger est le fichier « bootstrap-tour-standalone.css » 
 Le fichier se charge en 0,06 secondes .
-**IMG 3**
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/todos-img-3.jpg)
 
 ### Onglet Performance
 
 **Ajout d'un item**
-**IMG 4**
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/todos-img-4.jpg)
 
 **Suppression d’un item**
-**IMG 5**
+![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/todos-img-5.jpg)
