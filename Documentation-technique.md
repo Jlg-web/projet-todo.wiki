@@ -1,14 +1,1 @@
-## Méthode addItem
-
-```javascript	
-Controller.prototype.addItem = function (title) {
- var self = this;
- if (title.trim() === '') {
-  return;
- }
-  self.model.create(title, function () {
-  self.view.render('clearNewTodo');
-  self._filter(true);
- });
-};
-```
+https://jlg-web.github.io/projet-todo/jsdoc/index.html
