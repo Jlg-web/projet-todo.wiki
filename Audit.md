@@ -1,5 +1,3 @@
-## 1- Fonctionnement
-
 ## Analyse du site concurrent TodoListMe
 
 ### Fonctionnement du site : 
@@ -15,7 +13,7 @@ Ce site utilise les frameworks javascript suivants :
 - jQuey UI
 - List.js
 
-## 2- Outils chrome - analyse de la performance
+## Outils chrome - analyse de la performance
 
 ### Onglet Network
 
@@ -39,3 +37,39 @@ en background du site. Le fichier se charge en 0,45 secondes .
 ![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/img-5.jpg)
 
 
+***
+
+
+## Analyse de notre site Todos
+
+### Fonctionnement du site : 
+
+Une application de todo-liste permettant de réaliser plusieurs actions :
+- Entrez un premier élément dans l’input de création de todo
+- Ajouter ou supprimer des tâches de manière intuitive et claire
+- Éditer une tâche en double cliquant sur celle-ci
+- Filtrer les différentes tâches par tâche active, complétée ou voir 
+l’ensemble des tâches
+- Sélectionner plusieurs tâches et les supprimer en un clique
+
+## Outils chrome - analyse de la performance
+
+### Onglet Network
+
+**IMG 1**
+Affichage complet du site : **6.38 secondes**
+
+**IMG 2**
+Affichage complet du site (version slow 3G) : **12.92 secondes**
+
+Le fichier le plus long à charger est le fichier « bootstrap-tour-standalone.css » 
+Le fichier se charge en 0,06 secondes .
+**IMG 3**
+
+### Onglet Performance
+
+**Ajout d'un item**
+**IMG 4**
+
+**Suppression d’un item**
+**IMG 5**
