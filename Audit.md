@@ -73,3 +73,22 @@ Le fichier se charge en 0,06 secondes .
 
 **Suppression d’un item**
 ![DESCRIPTION DE L'IMAGE](https://github.com/Jlg-web/projet-todo/blob/main/wiki/img/audit/todos-img-5.jpg)
+
+
+
+# Conclusion
+**Application concurrente**
+- Application plutôt lente 
+- Non optimisé ( poids des images …)
+- Plusieurs fonctionnalités intéressantes ( système de filtres
+et classement par catégories par exemple )
+
+**Notre application**
+- Rapide et optimisé
+- Site intuitif
+- L’ajout de différentes catégories comme sur
+ l’application concurrente pourrait être intéreressant.
+- Le code pourrait être amélioré (utilisation de javascript ES6, 
+notation classe et constructor)
+
+
